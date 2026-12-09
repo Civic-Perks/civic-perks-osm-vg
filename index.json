@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "VG",
+  "name": "VG"
+ },
+ "at": "2026-12-09T21:17:53Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1798,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 1798,
+   "bytes": 118857,
+   "south": 18.3129,
+   "north": 18.749
+  }
+ ],
+ "bytes": 118857,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 36,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 36,
+    "bytes": 2680,
+    "south": 18.3855,
+    "north": 18.7205
+   }
+  ],
+  "bytes": 2680
+ },
+ "repository": "civic-perks-osm-vg",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
